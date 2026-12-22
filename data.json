@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T14:08:39Z",
+ "built": "2026-12-22T23:11:44Z",
  "videos": [
   {
    "film": "video1",
@@ -901,8 +901,8 @@
    "forecast_7d": 1270,
    "forecast_30d": 1270,
    "confidence": "высокая",
-   "age_h": 1680.0,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1689.0,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1016,8 +1016,8 @@
    "forecast_7d": 1536,
    "forecast_30d": 1536,
    "confidence": "высокая",
-   "age_h": 1656.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1665.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1131,8 +1131,8 @@
    "forecast_7d": 2828,
    "forecast_30d": 2828,
    "confidence": "высокая",
-   "age_h": 1632.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1641.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1246,8 +1246,8 @@
    "forecast_7d": 1513,
    "forecast_30d": 1513,
    "confidence": "высокая",
-   "age_h": 1608.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1617.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1361,8 +1361,8 @@
    "forecast_7d": 1431,
    "forecast_30d": 1431,
    "confidence": "высокая",
-   "age_h": 1584.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1593.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1476,8 +1476,8 @@
    "forecast_7d": 1366,
    "forecast_30d": 1366,
    "confidence": "высокая",
-   "age_h": 1560.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1569.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1591,8 +1591,8 @@
    "forecast_7d": 1729,
    "forecast_30d": 1729,
    "confidence": "высокая",
-   "age_h": 1536.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1545.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1706,8 +1706,8 @@
    "forecast_7d": 1044,
    "forecast_30d": 1044,
    "confidence": "высокая",
-   "age_h": 1512.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1521.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1821,8 +1821,8 @@
    "forecast_7d": 1501,
    "forecast_30d": 1501,
    "confidence": "высокая",
-   "age_h": 1487.6,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1496.7,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -1936,8 +1936,8 @@
    "forecast_7d": 1341,
    "forecast_30d": 1341,
    "confidence": "высокая",
-   "age_h": 1464.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1473.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2051,8 +2051,8 @@
    "forecast_7d": 1088,
    "forecast_30d": 1088,
    "confidence": "высокая",
-   "age_h": 1440.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1449.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2166,8 +2166,8 @@
    "forecast_7d": 311,
    "forecast_30d": 311,
    "confidence": "высокая",
-   "age_h": 1416.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1425.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2281,8 +2281,8 @@
    "forecast_7d": 1167,
    "forecast_30d": 1167,
    "confidence": "высокая",
-   "age_h": 1392.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1401.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2396,8 +2396,8 @@
    "forecast_7d": 1117,
    "forecast_30d": 1117,
    "confidence": "высокая",
-   "age_h": 1368.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1377.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2511,8 +2511,8 @@
    "forecast_7d": 1525,
    "forecast_30d": 1525,
    "confidence": "высокая",
-   "age_h": 1364.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1373.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2626,8 +2626,8 @@
    "forecast_7d": 1436,
    "forecast_30d": 1436,
    "confidence": "высокая",
-   "age_h": 1344.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1353.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2741,8 +2741,8 @@
    "forecast_7d": 6982,
    "forecast_30d": 6982,
    "confidence": "высокая",
-   "age_h": 1340.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1349.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2856,8 +2856,8 @@
    "forecast_7d": 1341,
    "forecast_30d": 1341,
    "confidence": "высокая",
-   "age_h": 1320.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1329.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -2971,8 +2971,8 @@
    "forecast_7d": 1274,
    "forecast_30d": 1274,
    "confidence": "высокая",
-   "age_h": 1316.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1325.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3086,8 +3086,8 @@
    "forecast_7d": 2126,
    "forecast_30d": 2126,
    "confidence": "высокая",
-   "age_h": 1296.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1305.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3201,8 +3201,8 @@
    "forecast_7d": 1658,
    "forecast_30d": 1658,
    "confidence": "высокая",
-   "age_h": 1292.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1301.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3316,8 +3316,8 @@
    "forecast_7d": 6237,
    "forecast_30d": 6237,
    "confidence": "высокая",
-   "age_h": 1272.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1281.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3431,8 +3431,8 @@
    "forecast_7d": 1475,
    "forecast_30d": 1475,
    "confidence": "высокая",
-   "age_h": 1268.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1277.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3546,8 +3546,8 @@
    "forecast_7d": 1034,
    "forecast_30d": 1034,
    "confidence": "высокая",
-   "age_h": 1244.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1253.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3661,8 +3661,8 @@
    "forecast_7d": 1209,
    "forecast_30d": 1209,
    "confidence": "высокая",
-   "age_h": 1220.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1229.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3776,8 +3776,8 @@
    "forecast_7d": 6216,
    "forecast_30d": 6216,
    "confidence": "высокая",
-   "age_h": 1193.5,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1202.5,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3790,7 +3790,7 @@
     ],
     [
      0.06,
-     1.262
+     1.261
     ],
     [
      0.11,
@@ -3802,7 +3802,7 @@
     ],
     [
      0.21,
-     0.941
+     0.94
     ],
     [
      0.26,
@@ -3818,7 +3818,7 @@
     ],
     [
      0.41,
-     0.662
+     0.661
     ],
     [
      0.46,
@@ -3891,8 +3891,8 @@
    "forecast_7d": 14,
    "forecast_30d": 14,
    "confidence": "высокая",
-   "age_h": 1175.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1184.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -3995,7 +3995,7 @@
    "duration_s": 45,
    "publish_date": "2026-11-03",
    "status": "public",
-   "views": 1985,
+   "views": 1986,
    "likes": 35,
    "comments": 2,
    "shares": 0,
@@ -4003,11 +4003,11 @@
    "avg_view_sec": 38,
    "avg_view_pct": 85.4,
    "subs_gained": 2,
-   "forecast_7d": 1985,
-   "forecast_30d": 1985,
+   "forecast_7d": 1986,
+   "forecast_30d": 1986,
    "confidence": "высокая",
-   "age_h": 1170.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1179.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4121,8 +4121,8 @@
    "forecast_7d": 2822,
    "forecast_30d": 2822,
    "confidence": "высокая",
-   "age_h": 1151.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1160.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4225,7 +4225,7 @@
    "duration_s": 46,
    "publish_date": "2026-11-04",
    "status": "public",
-   "views": 5802,
+   "views": 5803,
    "likes": 102,
    "comments": 0,
    "shares": 0,
@@ -4233,11 +4233,11 @@
    "avg_view_sec": 38,
    "avg_view_pct": 83.7,
    "subs_gained": 4,
-   "forecast_7d": 5802,
-   "forecast_30d": 5802,
+   "forecast_7d": 5803,
+   "forecast_30d": 5803,
    "confidence": "высокая",
-   "age_h": 1146.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1155.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4258,7 +4258,7 @@
     ],
     [
      0.16,
-     1.088
+     1.087
     ],
     [
      0.21,
@@ -4266,7 +4266,7 @@
     ],
     [
      0.26,
-     0.983
+     0.982
     ],
     [
      0.31,
@@ -4274,7 +4274,7 @@
     ],
     [
      0.36,
-     0.906
+     0.905
     ],
     [
      0.41,
@@ -4282,7 +4282,7 @@
     ],
     [
      0.46,
-     0.821
+     0.82
     ],
     [
      0.51,
@@ -4306,7 +4306,7 @@
     ],
     [
      0.76,
-     0.684
+     0.683
     ],
     [
      0.81,
@@ -4318,7 +4318,7 @@
     ],
     [
      0.91,
-     0.618
+     0.617
     ],
     [
      0.96,
@@ -4326,7 +4326,7 @@
     ],
     [
      1,
-     0.519
+     0.518
     ]
    ]
   },
@@ -4351,8 +4351,8 @@
    "forecast_7d": 1312,
    "forecast_30d": 1312,
    "confidence": "высокая",
-   "age_h": 1127.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1136.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4466,8 +4466,8 @@
    "forecast_7d": 109,
    "forecast_30d": 109,
    "confidence": "высокая",
-   "age_h": 1030.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1039.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4581,8 +4581,8 @@
    "forecast_7d": 1087,
    "forecast_30d": 1087,
    "confidence": "высокая",
-   "age_h": 1027.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1036.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4696,8 +4696,8 @@
    "forecast_7d": 1240,
    "forecast_30d": 1240,
    "confidence": "высокая",
-   "age_h": 1013.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1022.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4811,8 +4811,8 @@
    "forecast_7d": 1246,
    "forecast_30d": 1246,
    "confidence": "высокая",
-   "age_h": 1008.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1017.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -4926,8 +4926,8 @@
    "forecast_7d": 1029,
    "forecast_30d": 1029,
    "confidence": "высокая",
-   "age_h": 1003.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 1012.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5041,8 +5041,8 @@
    "forecast_7d": 4,
    "forecast_30d": 4,
    "confidence": "высокая",
-   "age_h": 989.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 998.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5071,8 +5071,8 @@
    "forecast_7d": 930,
    "forecast_30d": 930,
    "confidence": "высокая",
-   "age_h": 984.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 993.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5186,8 +5186,8 @@
    "forecast_7d": 1010,
    "forecast_30d": 1010,
    "confidence": "высокая",
-   "age_h": 979.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 988.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5301,8 +5301,8 @@
    "forecast_7d": 236,
    "forecast_30d": 236,
    "confidence": "высокая",
-   "age_h": 958.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 967.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5416,8 +5416,8 @@
    "forecast_7d": 31,
    "forecast_30d": 31,
    "confidence": "высокая",
-   "age_h": 955.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 964.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5446,8 +5446,8 @@
    "forecast_7d": 975,
    "forecast_30d": 975,
    "confidence": "высокая",
-   "age_h": 941.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 950.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5561,8 +5561,8 @@
    "forecast_7d": 969,
    "forecast_30d": 969,
    "confidence": "высокая",
-   "age_h": 936.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 945.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5665,7 +5665,7 @@
    "duration_s": 46,
    "publish_date": "2026-11-13",
    "status": "public",
-   "views": 1008,
+   "views": 1009,
    "likes": 14,
    "comments": 0,
    "shares": 0,
@@ -5673,11 +5673,11 @@
    "avg_view_sec": 20,
    "avg_view_pct": 43.7,
    "subs_gained": 1,
-   "forecast_7d": 1008,
-   "forecast_30d": 1008,
+   "forecast_7d": 1009,
+   "forecast_30d": 1009,
    "confidence": "высокая",
-   "age_h": 931.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 940.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5791,8 +5791,8 @@
    "forecast_7d": 1045,
    "forecast_30d": 1045,
    "confidence": "высокая",
-   "age_h": 917.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 926.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -5906,8 +5906,8 @@
    "forecast_7d": 1177,
    "forecast_30d": 1177,
    "confidence": "высокая",
-   "age_h": 912.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 921.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6021,8 +6021,8 @@
    "forecast_7d": 1433,
    "forecast_30d": 1433,
    "confidence": "высокая",
-   "age_h": 907.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 916.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6136,8 +6136,8 @@
    "forecast_7d": 24,
    "forecast_30d": 24,
    "confidence": "высокая",
-   "age_h": 862.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 871.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6251,8 +6251,8 @@
    "forecast_7d": 157,
    "forecast_30d": 157,
    "confidence": "высокая",
-   "age_h": 859.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 868.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6366,8 +6366,8 @@
    "forecast_7d": 763,
    "forecast_30d": 763,
    "confidence": "высокая",
-   "age_h": 845.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 854.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6476,13 +6476,13 @@
    "shares": 0,
    "watch_min": 55,
    "avg_view_sec": 19,
-   "avg_view_pct": 47.5,
+   "avg_view_pct": 47.2,
    "subs_gained": 0,
    "forecast_7d": 303,
    "forecast_30d": 303,
    "confidence": "высокая",
-   "age_h": 840.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 849.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6491,11 +6491,11 @@
    "retention": [
     [
      0.01,
-     1.201
+     1.2
     ],
     [
      0.06,
-     1.101
+     1.1
     ],
     [
      0.11,
@@ -6503,75 +6503,75 @@
     ],
     [
      0.16,
-     0.912
+     0.906
     ],
     [
      0.21,
-     0.767
+     0.762
     ],
     [
      0.26,
-     0.629
+     0.625
     ],
     [
      0.31,
-     0.579
+     0.575
     ],
     [
      0.36,
-     0.516
+     0.512
     ],
     [
      0.41,
-     0.434
+     0.431
     ],
     [
      0.46,
-     0.396
+     0.394
     ],
     [
      0.51,
-     0.327
+     0.325
     ],
     [
      0.56,
-     0.315
+     0.312
     ],
     [
      0.61,
-     0.283
+     0.281
     ],
     [
      0.66,
-     0.283
+     0.281
     ],
     [
      0.71,
-     0.27
+     0.269
     ],
     [
      0.76,
-     0.27
+     0.269
     ],
     [
      0.81,
-     0.258
+     0.256
     ],
     [
      0.86,
-     0.239
+     0.237
     ],
     [
      0.91,
-     0.226
+     0.225
     ],
     [
      0.96,
-     0.226
+     0.225
     ],
     [
      1,
-     0.214
+     0.212
     ]
    ]
   },
@@ -6596,8 +6596,8 @@
    "forecast_7d": 499,
    "forecast_30d": 499,
    "confidence": "высокая",
-   "age_h": 835.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 844.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6711,8 +6711,8 @@
    "forecast_7d": 210,
    "forecast_30d": 210,
    "confidence": "высокая",
-   "age_h": 821.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 830.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6826,8 +6826,8 @@
    "forecast_7d": 1023,
    "forecast_30d": 1023,
    "confidence": "высокая",
-   "age_h": 816.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 825.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6941,8 +6941,8 @@
    "forecast_7d": 5,
    "forecast_30d": 5,
    "confidence": "высокая",
-   "age_h": 811.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 820.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -6971,8 +6971,8 @@
    "forecast_7d": 33,
    "forecast_30d": 33,
    "confidence": "высокая",
-   "age_h": 790.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 799.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7086,8 +7086,8 @@
    "forecast_7d": 855,
    "forecast_30d": 855,
    "confidence": "высокая",
-   "age_h": 787.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 796.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7201,8 +7201,8 @@
    "forecast_7d": 6,
    "forecast_30d": 6,
    "confidence": "высокая",
-   "age_h": 773.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 782.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7231,8 +7231,8 @@
    "forecast_7d": 929,
    "forecast_30d": 929,
    "confidence": "высокая",
-   "age_h": 768.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 777.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7346,8 +7346,8 @@
    "forecast_7d": 1048,
    "forecast_30d": 1048,
    "confidence": "высокая",
-   "age_h": 763.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 772.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7461,8 +7461,8 @@
    "forecast_7d": 247,
    "forecast_30d": 247,
    "confidence": "высокая",
-   "age_h": 749.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 758.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7576,8 +7576,8 @@
    "forecast_7d": 369,
    "forecast_30d": 369,
    "confidence": "высокая",
-   "age_h": 744.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 753.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7691,8 +7691,8 @@
    "forecast_7d": 9,
    "forecast_30d": 9,
    "confidence": "высокая",
-   "age_h": 739.1,
-   "updated": "2026-12-22T14:08:10Z",
+   "age_h": 748.2,
+   "updated": "2026-12-22T23:11:20Z",
    "source": "api",
    "subscribers": 70,
    "subscribers_30d": 70,
@@ -7706,7 +7706,7 @@
   "title": "Historic Bind",
   "thumb": "https://yt3.ggpht.com/u7dwRu88ApFsvndybToftqSw04gS_z_PMFq_Sazg97RLrrJoAtPaxDHhjKpNZvpJzN0PlhEQsg=s88-c-k-c0x00ffffff-no-rj",
   "subscribers": 70,
-  "views": 83697,
+  "views": 83699,
   "videos": 63,
   "forecast_30d_subscribers": 70
  },
@@ -8186,6 +8186,13 @@
    0,
    0,
    0
+  ],
+  [
+   "2026-12-20",
+   7,
+   0,
+   0,
+   0
   ]
  ],
  "traffic": [
@@ -8195,7 +8202,7 @@
   ],
   [
    "YT_SEARCH",
-   3181
+   3188
   ],
   [
    "YT_OTHER_PAGE",
@@ -8287,19 +8294,19 @@
  "devices": [
   [
    "MOBILE",
-   64346
+   64350
   ],
   [
    "TABLET",
-   9378
+   9379
   ],
   [
    "DESKTOP",
-   5089
+   5090
   ],
   [
    "TV",
-   4786
+   4787
   ]
  ],
  "audience": [
@@ -8382,7 +8389,7 @@
  "content_type": [
   [
    "shorts",
-   83287
+   83294
   ],
   [
    "videoOnDemand",
